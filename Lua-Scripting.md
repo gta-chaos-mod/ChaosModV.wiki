@@ -94,20 +94,22 @@ You can reload all your scripts in-game by simply turning the mod off and on aga
 
 Other than functions provided by the `base, math, table, string` and `bit32` lua libraries and the natives provided by `natives_def.lua`, the following functions are available:
 
-`print(string)`: Prints a string in the `chaosLog.txt` file
-`_invoke(nativeHash, returnType, arguments...)`: Invokes a native
-`WAIT(ms)`: Pauses the current fiber for `x` milliseconds
-`GetTickCount()`: Calls the WIN32 `GetTickCount64` function
+```lua
+print(string): Prints a string in the `chaosLog.txt` file
+_invoke(nativeHash, returnType, arguments...): Invokes a native
+WAIT(ms): Pauses the current fiber for `x` milliseconds
+GetTickCount(): Calls the WIN32 `GetTickCount64` function
 
-`GetAllPeds()`: Returns all existing peds on the world
-`GetAllVehicles()`: Returns all existing vehicles on the world
-`GetAllProps()`: Returns all existing props on the world
+GetAllPeds(): Returns all existing peds on the world
+GetAllVehicles(): Returns all existing vehicles on the world
+GetAllProps(): Returns all existing props on the world
 
-`CreatePoolPed(pedType, modelHash, x, y, z, heading)`: Creates a ped and adds it to the mod's pool for automatic cleanup
-`CreatePoolVehicle(modelHash, x, y, z, heading)`: Creates a vehicle and adds it to the mod's pool for automatic cleanup
-`CreatePoolProp(modelHash, x, y, z, dynamic)`: Creates a prop and adds it to the mod's pool for automatic cleanup
+CreatePoolPed(pedType, modelHash, x, y, z, heading): Creates a ped and adds it to the mod's pool for automatic cleanup
+CreatePoolVehicle(modelHash, x, y, z, heading): Creates a vehicle and adds it to the mod's pool for automatic cleanup
+CreatePoolProp(modelHash, x, y, z, dynamic): Creates a prop and adds it to the mod's pool for automatic cleanup
 
-`CreateTempVehicle(modelHash, x, y, z, heading)`: Creates a vehicle with `SET_VEHICLE_AS_NO_LONGER_NEEDED` already applied
+CreateTempVehicle(modelHash, x, y, z, heading): Creates a vehicle with `SET_VEHICLE_AS_NO_LONGER_NEEDED` already applied
+```
 
 ## Pointers
 
