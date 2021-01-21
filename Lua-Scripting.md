@@ -108,3 +108,44 @@ Other than functions provided by the `base, math, table, string` and `bit32` lua
 `CreatePoolProp(modelHash, x, y, z, dynamic)`: Creates a prop and adds it to the mod's pool for automatic cleanup
 
 `CreateTempVehicle(modelHash, x, y, z, heading)`: Creates a vehicle with `SET_VEHICLE_AS_NO_LONGER_NEEDED` already applied
+
+## Pointers
+
+Some natives require pointers as arguments. You can use `Holder`s in those cases.
+
+Storing data inside a Holder and accessing it afterwards:
+
+```lua
+local r, g, b = Holder(), Holder(), Holder()
+
+GET_VEHICLE_CUSTOM_PRIMARY_COLOUR(vehicle, r, g, b)
+
+print(r:AsInteger() .. " " .. g:AsInteger() .. " " .. b:AsInteger())
+```
+
+(You can also use `AsFloat` or `AsString` if those apply to the type of the data)
+
+Sending data to a native:
+
+```lua
+DELETE_ENTITY(Holder(vehicle))
+```
+
+## Vector3
+
+Receiving a Vector3:
+
+```lua
+local playerCoords = GET_ENTITY_COORDS(playerPed)
+
+print(playerCoords.x .. " " .. playerCoords.y .. " " .. playerCoords.z)
+```
+
+Creating a Vector3:
+
+```lua
+local vector = Vector3(5.0, 3.0, 1.0)
+
+print(vector.x .. " " .. vector.y .. " " .. vector.z)
+-- Will print: 5.0 3.0 1.0
+```
