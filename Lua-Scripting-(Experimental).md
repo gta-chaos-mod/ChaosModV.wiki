@@ -12,8 +12,7 @@ Here's an example what a script can look like
 ScriptInfo = {
     Name = "Party Time",
     ScriptId = "misc_partytime",
-    TimedType = "Permanent",
-    WeightMultiplier = 6,
+    TimedType = "Normal",
     IncompatibleIds = {
         "vehs_rainbow"
     }
