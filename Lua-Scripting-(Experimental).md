@@ -1,4 +1,4 @@
-Starting with 1.8.3 you are able to write your own effects completely in Lua! Here's how it works:
+Starting with 1.9 you are able to write your own effects completely in Lua! Here's how it works:
 
 (If you don't have a `natives_def.lua` already) Go to the scripts folder inside the repository and run the `generate_natives.py` scripts. After a few seconds it should have generated a `natives_def.lua` file in the same folder. Move the resulting file into your game's `chaosmod` folder.
 
@@ -52,6 +52,7 @@ ScriptInfo = {
     ScriptId = "misc_partytime",   -- An unique id for your effect, required
     TimedType = "Permanent",       -- The timed type of your effect, optional (defaults to None)
     WeightMultiplier = 6,          -- Weight multiplier of your effect to make it more / less likely to occur randomly, optional
+    IsMeta = false,                -- Whether this effect is a meta effect, optional
     IncompatibleIds = {            -- A list of incompatible effects listed by their ids, optional
         "vehs_rainbow"
     }
