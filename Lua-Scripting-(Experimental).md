@@ -43,7 +43,7 @@ function OnTick()
 end
 ```
 
-## ScriptInfo
+## Script Info
 Your script will need to contain a `ScriptInfo` table to be able to register as an effect. The table either must or can contain the following:
 
 ```lua
@@ -89,7 +89,7 @@ Errors are printed in the `chaosLog.txt` file.
 ## Hot Reloading
 You can reload all your scripts in-game by simply turning the mod off and on again with the `CTRL + L` shortcut.
 
-## Available functions
+## Available Functions
 Other than functions provided by the `base, math, table, string` and `bit32` lua libraries and the natives provided by `natives_def.lua`, the following functions are available:
 
 ```lua
