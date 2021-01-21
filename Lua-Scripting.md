@@ -1,0 +1,110 @@
+Starting with 1.8.3 you are able to write your own effects completely in Lua! Here's how it works:
+
+Go to the scripts folder inside the repository and run the `generate_natives.py` scripts. After a few seconds it should have generated a `natives_def.lua` file in the same folder. Move the resulting file into your game's `chaosmod` folder.
+
+Afterwards create a `custom_scripts` folder in the same directory. That's where all the lua scripts will be stored in.
+
+Now create your own lua script inside that folder.
+
+
+## Example
+Here's an example what a script can look like
+```lua
+ScriptInfo = {
+    Name = "Party Time",
+    ScriptId = "misc_partytime",
+    TimedType = "Permanent",
+    WeightMultiplier = 6,
+    IncompatibleIds = {
+        "vehs_rainbow"
+    }
+}
+
+function OnStart()
+    print("Yay party! :D")
+end
+
+function OnStop()
+    print("Party over :(")
+
+    local playerPed = PLAYER_PED_ID()
+    local playerVehicle = GET_VEHICLE_PED_IS_IN(playerPed)
+
+    if playerVehicle then
+        SET_ENTITY_AS_MISSION_ENTITY(playerVehicle)
+        DELETE_ENTITY(Holder(playerVehicle))
+    end
+end
+
+function OnTick()
+    for _, vehicle in ipairs(GetAllVehicles()) do
+        SET_VEHICLE_ENGINE_HEALTH(vehicle, -1.0)
+        SET_VEHICLE_CUSTOM_PRIMARY_COLOUR(vehicle, math.random(255), math.random(255), math.random(255))
+    end
+end
+```
+
+## ScriptInfo
+
+Your script will need to contain a `ScriptInfo` table to be able to register as an effect. The table either must or can contain the following:
+
+```lua
+ScriptInfo = {
+    Name = "Party Time",           -- The name of your effect to display, required
+    ScriptId = "misc_partytime",   -- An unique id for your effect, required
+    TimedType = "Permanent",       -- The timed type of your effect, optional (defaults to None)
+    WeightMultiplier = 6,          -- Weight multiplier of your effect to make it more / less likely to occur randomly, optional
+    IncompatibleIds = {            -- A list of incompatible effects listed by their ids, optional
+        "vehs_rainbow"
+    }
+}
+```
+
+## Timed Types
+
+The following timed types exist:
+
+```lua
+"None"           -- Non-timed effect
+"Normal"         -- Normal timed effect
+"Short"          -- Short timed effect
+"Permanent"      -- Permanent effect
+"Custom"         -- Timed effect with custom duration in seconds (also needs CustomTime entry in ScriptInfo)
+```
+
+## Return Types
+
+The following return types exist:
+
+```lua
+ReturnType = {
+    None,
+    Integer,
+    String,
+    Float,
+    Vector3
+}
+```
+
+## Hot reloading
+
+You can reload all your scripts in-game by simply turning the mod off and on again with the `CTRL + L` shortcut.
+
+## Available functions
+
+Other than functions provided by the `base, math, table, string` and `bit32` lua libraries and the natives provided by `natives_def.lua`, the following functions are available:
+
+`print(string)`: Prints a string in the `chaosLog.txt` file
+`_invoke(nativeHash, returnType, arguments...)`: Invokes a native
+`WAIT(ms)`: Pauses the current fiber for `x` milliseconds
+`GetTickCount()`: Calls the WIN32 `GetTickCount64` function
+
+`GetAllPeds()`: Returns all existing peds on the world
+`GetAllVehicles()`: Returns all existing vehicles on the world
+`GetAllProps()`: Returns all existing props on the world
+
+`CreatePoolPed(pedType, modelHash, x, y, z, heading)`: Creates a ped and adds it to the mod's pool for automatic cleanup
+`CreatePoolVehicle(modelHash, x, y, z, heading)`: Creates a vehicle and adds it to the mod's pool for automatic cleanup
+`CreatePoolProp(modelHash, x, y, z, dynamic)`: Creates a prop and adds it to the mod's pool for automatic cleanup
+
+`CreateTempVehicle(modelHash, x, y, z, heading)`: Creates a vehicle with `SET_VEHICLE_AS_NO_LONGER_NEEDED` already applied
