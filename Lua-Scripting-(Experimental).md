@@ -6,7 +6,6 @@ Afterwards create a `custom_scripts` folder in the same directory. That's where 
 
 Now create your own lua script inside that folder.
 
-
 ## Example
 Here's an example what a script can look like
 ```lua
@@ -45,7 +44,6 @@ end
 ```
 
 ## ScriptInfo
-
 Your script will need to contain a `ScriptInfo` table to be able to register as an effect. The table either must or can contain the following:
 
 ```lua
@@ -73,7 +71,6 @@ The following timed types exist:
 ```
 
 ## Return Types
-
 The following return types exist:
 
 ```lua
@@ -86,12 +83,13 @@ ReturnType = {
 }
 ```
 
-## Hot reloading
+## Errors
+Errors are printed in the `chaosLog.txt` file.
 
+## Hot Reloading
 You can reload all your scripts in-game by simply turning the mod off and on again with the `CTRL + L` shortcut.
 
 ## Available functions
-
 Other than functions provided by the `base, math, table, string` and `bit32` lua libraries and the natives provided by `natives_def.lua`, the following functions are available:
 
 ```lua
@@ -112,7 +110,6 @@ CreateTempVehicle(modelHash, x, y, z, heading): Creates a vehicle with `SET_VEHI
 ```
 
 ## Pointers
-
 Some natives require pointers as arguments. You can use `Holder`s in those cases.
 
 Storing data inside a Holder and accessing it afterwards:
@@ -134,7 +131,6 @@ DELETE_ENTITY(Holder(vehicle))
 ```
 
 ## Vector3
-
 Receiving a Vector3:
 
 ```lua
