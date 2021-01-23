@@ -86,6 +86,7 @@ ReturnType = {
 
 ## Errors
 Errors are printed in the `chaosLog.txt` file.
+You can enable a console window for logs by creating a `.enableconsole` file inside the chaosmod folder.
 
 ## Hot Reloading
 You can reload all your scripts in-game by simply turning the mod off and on again with the `CTRL + L` shortcut.
