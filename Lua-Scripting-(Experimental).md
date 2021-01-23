@@ -110,6 +110,10 @@ CreatePoolVehicle(modelHash, x, y, z, heading): Creates a vehicle and adds it to
 CreatePoolProp(modelHash, x, y, z, dynamic): Creates a prop and adds it to the mod's pool for automatic cleanup
 
 CreateTempVehicle(modelHash, x, y, z, heading): Creates a vehicle with `SET_VEHICLE_AS_NO_LONGER_NEEDED` already applied
+
+GetAllWeapons(): Returns every existing weapon in the game
+GetAllPedModels(): Returns every existing ped model in the game
+GetAllVehicleModels(): Returns every existing vehicle model in the game
 ```
 
 ## Pointers
