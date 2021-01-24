@@ -137,7 +137,7 @@ Sending data to a native:
 DELETE_ENTITY(Holder(vehicle))
 ```
 
-(Note that the data passed to the Holder won't be modified (e.g. `DELETE_ENTITY` won't set `vehicle` to `nil` in this case).
+Note that the data passed to the Holder won't be modified (e.g. `DELETE_ENTITY` won't set `vehicle` to `nil` in this case).
 
 ## Vector3
 Receiving a Vector3:
