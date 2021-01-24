@@ -49,10 +49,10 @@ Your script will need to contain a `ScriptInfo` table to be able to register as 
 ScriptInfo = {
     Name = "Party Time",           -- The name of your effect to display, required
     ScriptId = "misc_partytime",   -- An unique id for your effect, required
-    TimedType = "Permanent",       -- The timed type of your effect, optional (defaults to None)
-    WeightMultiplier = 6,          -- Weight multiplier of your effect to make it more / less likely to occur randomly, optional
-    IsMeta = false,                -- Whether this effect is a meta effect, optional
-    IncompatibleIds = {            -- A list of incompatible effects listed by their ids, optional
+    TimedType = "Permanent",       -- The timed type of your effect, optional (defaults to none)
+    WeightMultiplier = 6,          -- Weight multiplier of your effect to make it more / less likely to occur randomly, optional (defaults to 5)
+    IsMeta = false,                -- Whether this effect is a meta effect, optional (defaults to false)
+    IncompatibleIds = {            -- A list of incompatible effects listed by their ids, optional (defaults to none)
         "vehs_rainbow"
     }
 }
