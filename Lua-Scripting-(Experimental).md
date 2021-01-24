@@ -7,7 +7,7 @@ Afterwards create a `custom_scripts` folder in the same directory. That's where 
 Now create your own lua script inside that folder.
 
 ## Example
-Here's an example what a script can look like
+Here's an example what a script can look like:
 ```lua
 ScriptInfo = {
     Name = "Party Time",
