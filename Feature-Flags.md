@@ -10,4 +10,4 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 `.forcenovotingconsole`: Disables the voting proxy console on debug builds
 
-`.twitchpoll`: **!DISABLED SINCE MOD VERSION 1.5!** Use Twitch polls for voting
+`.twitchpoll`: **DISABLED SINCE MOD VERSION 1.5!** Use Twitch polls for voting
