@@ -1,4 +1,4 @@
-Starting with 1.9 you are able to write your own effects completely in Lua! Here's how it works:
+Starting with mod version 1.9 you are able to write your own effects completely in Lua! Here's how it works:
 
 (If you don't have a `natives_def.lua` already) Go to the scripts folder inside the repository and run the `generate_natives.py` scripts. After a few seconds it should have generated a `natives_def.lua` file in the same folder. Move the resulting file into your game's `chaosmod` folder.
 
