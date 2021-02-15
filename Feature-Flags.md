@@ -4,7 +4,7 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 `.skipintro`: Skips the intro + legal screens on game startup
 
-`.skipdlcs`: Skips the loading of any dlcs (will cause some issues with animations)
+`.skipdlcs`: Disables the loading of dlcs (will cause some issues with animations)
 
 `.fulldumps`: Generate fulldumps instead of minidumps on game crash
 
