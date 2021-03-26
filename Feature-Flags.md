@@ -12,6 +12,8 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 `.forcenovotingconsole`: Disables the voting proxy console on debug builds
 
+`.forcefailsafe`: Force enable Failsafe feature regardless of build version
+
 ## Deprecated Flags
 
 `.twitchmode`: **NOT REQUIRED ANYMORE STARTING WITH MOD VERSION 1.6!** Enable twitch voting & show twitch tab in config utility
