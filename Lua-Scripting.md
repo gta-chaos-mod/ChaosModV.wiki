@@ -85,7 +85,7 @@ ReturnType = {
 ```
 
 ## Errors
-Errors are printed in the `chaosLog.txt` file.
+Errors are printed in the `chaoslog.txt` file.
 
 You can enable a console window for logs by creating a `.enableconsole` file inside the chaosmod folder.
 
