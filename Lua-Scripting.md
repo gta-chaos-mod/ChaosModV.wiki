@@ -52,6 +52,8 @@ ScriptInfo = {
     TimedType = "Permanent",       -- The timed type of your effect, optional (defaults to none)
     WeightMultiplier = 6,          -- Weight multiplier of your effect to make it more / less likely to occur randomly, optional (defaults to 5)
     IsMeta = false,                -- Whether this effect is a meta effect, optional (defaults to false)
+    ExcludeFromVoting = false,     -- Whether this effect should be excluded from voting (defaults to false)
+    IsUtility = false,             -- Whether this effect should only be able to be activated through the debug menu (defaults to false)
     IncompatibleIds = {            -- A list of incompatible effects listed by their ids, optional (defaults to none)
         "vehs_rainbow"
     }
