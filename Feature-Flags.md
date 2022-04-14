@@ -2,7 +2,7 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 ## Available Flags
 
-`.skipintro`: Skips the intro + legal screens on game startup
+`.skipintro`: Skips the intro + legal screens on game startup (breaks bink playback)
 
 `.skipdlcs`: Disables the loading of dlcs (will cause some issues with animations)
 
