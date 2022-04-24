@@ -118,6 +118,31 @@ GetAllPedModels(): Returns every existing ped model in the game
 GetAllVehicleModels(): Returns every existing vehicle model in the game
 ```
 
+## Meta Modifiers
+You can modify some of the behaviors of the mod using Meta Attributes.
+
+```lua
+function OnStart()
+    MetaModifiers.FlipChaosUI(true)
+    MetaModifiers.AdditionalEffectsToDispatch(99999)
+end
+
+function OnStop()
+    MetaModifiers.FlipChaosUI(false)
+    MetaModifiers.AdditionalEffectsToDispatch(0)
+end
+```
+
+As of writing, the following modifiers are available:
+```lua
+EffectDurationModifier(float)
+TimerSpeedModifier(float)
+AdditionalEffectsToDispatch(ubyte)
+HideChaosUI(bool)
+DisableChaos(bool)
+FlipChaosUI(bool)
+```
+
 ## Pointers
 Some natives require pointers as arguments. You can use `Holder`s in those cases.
 
