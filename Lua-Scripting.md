@@ -119,7 +119,7 @@ GetAllVehicleModels(): Returns every existing vehicle model in the game
 ```
 
 ## Meta Modifiers
-You can modify some of the behaviors of the mod using Meta Attributes.
+You can modify some of the behaviors of the mod using Meta Modifier.
 
 ```lua
 function OnStart()
