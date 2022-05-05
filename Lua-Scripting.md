@@ -129,8 +129,7 @@ EffectGroupInfo = {
     WeightMultiplier = 3   -- Weight multiplier, Ranges from 1 (lowest) - 65535 (highest), defaults to 1
 }
 ```
-Effect groups may not have a duplicate name; later registrations of an effect group with the same name will be ignored and the weight multiplier of the previous registration will be used.
-As a recommendation, you should keep the effect group definitions in separate script files for organization purposes.
+Effect groups may not have a duplicate name; later registrations of an effect group with the same name will be ignored and the weight multiplier of the previous registration will be used. As a recommendation, you should keep the effect group definitions in separate script files for organization purposes.
 
 ## Meta Modifiers
 You can modify some of the behaviors of the mod using Meta Modifiers.
