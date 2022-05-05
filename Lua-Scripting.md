@@ -1,13 +1,13 @@
 Starting with mod version 1.9 you are able to write your own effects completely in Lua! Here's how it works:
 
-(If you don't have a `natives_def.lua` already) Go to the scripts folder inside the repository and run the `generate_natives.py` scripts. After a few seconds it should have generated a `natives_def.lua` file in the same folder. Move the resulting file into your game's `chaosmod` folder.
+If you don't have a `natives_def.lua` already: Go to the scripts folder inside the repository and run the `generate_natives.py` script. After a few seconds it should have generated a `natives_def.lua` file in the same folder. Move the resulting file into your game's `chaosmod` folder.
 
 Afterwards create a `custom_scripts` folder in the same directory. That's where all the lua scripts will be stored in.
 
 Now create your own lua script inside that folder.
 
 ## Example
-Here's an example what a script can look like:
+Here's an example of what a script can look like:
 ```lua
 ScriptInfo = {
     Name = "Party Time",
@@ -47,14 +47,15 @@ Your script will need to contain a `ScriptInfo` table to be able to register as 
 
 ```lua
 ScriptInfo = {
-    Name = "Party Time",           -- The name of your effect to display, required
-    ScriptId = "misc_partytime",   -- An unique id for your effect, required
-    TimedType = "Permanent",       -- The timed type of your effect, optional (defaults to none)
-    WeightMultiplier = 6,          -- Weight multiplier of your effect to make it more / less likely to occur randomly, optional (defaults to 5)
-    IsMeta = false,                -- Whether this effect is a meta effect, optional (defaults to false)
-    ExcludeFromVoting = false,     -- Whether this effect should be excluded from voting (defaults to false)
-    IsUtility = false,             -- Whether this effect should only be able to be activated through the debug menu (defaults to false)
-    IncompatibleIds = {            -- A list of incompatible effects listed by their ids, optional (defaults to none)
+    Name = "Party Time",                 -- The name of your effect to display, required
+    ScriptId = "misc_partytime",         -- An unique id for your effect, required
+    TimedType = "Normal",                -- The timed type of your effect, optional (defaults to none)
+    WeightMultiplier = 5,                -- Weight multiplier of your effect to make it more / less likely to occur randomly, optional (defaults to 5)
+    IsMeta = false,                      -- Whether this effect is a meta effect, optional (defaults to false)
+    ExcludeFromVoting = false,           -- Whether this effect should be excluded from voting (defaults to false)
+    IsUtility = false,                   -- Whether this effect should only be able to be activated through the debug menu (defaults to false)
+    EffectGroup = "_group_weatherchange" -- Effect group to associate this effect with, groups effects together and affects weighting (defaults to none)
+    IncompatibleIds = {                  -- A list of incompatible effects listed by their ids, optional (defaults to none)
         "vehs_rainbow"
     }
 }
@@ -117,6 +118,19 @@ GetAllWeapons(): Returns every existing weapon in the game
 GetAllPedModels(): Returns every existing ped model in the game
 GetAllVehicleModels(): Returns every existing vehicle model in the game
 ```
+
+## Effect Groups
+Effects groups are a collection of different effects. During weighting, effects within an effect group will be affected by the weight of the current effect group. Effect groups are meant to group effects with a similar purpose (e.g. spawning a vehicle) together to keep the effect selection as diverse as possible. A list of built-in effect groups can be found [here](https://github.com/gta-chaos-mod/ChaosModV/blob/master/ChaosMod/Effects/EffectGroups.h#L28=).
+
+It's also possible to register your own effect groups:
+```lua
+EffectGroupInfo = {
+    Name = "group_test",   -- Name, should start with `group_` as a convention 
+    WeightMultiplier = 3   -- Weight multiplier, Ranges from 1 (lowest) - 65535 (highest), defaults to 1
+}
+```
+Effect groups may not have a duplicate name; later registrations of an effect group with the same name will be ignored and the weight multiplier of the previous registration will be used.
+As a recommendation, you should keep the effect group definitions in separate script files for organization purposes.
 
 ## Meta Modifiers
 You can modify some of the behaviors of the mod using Meta Modifiers.
