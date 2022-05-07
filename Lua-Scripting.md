@@ -55,6 +55,7 @@ ScriptInfo = {
     ExcludeFromVoting = false,           -- Whether this effect should be excluded from voting (defaults to false)
     IsUtility = false,                   -- Whether this effect should only be able to be activated through the debug menu (defaults to false)
     EffectGroup = "_group_weatherchange" -- Effect group to associate this effect with, groups effects together and affects weighting (defaults to none)
+    ShortcutKeycode = 0                  -- Trigger effect if virtual keycode is pressed, see https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes - 0 to disable (defaults to 0)
     IncompatibleIds = {                  -- A list of incompatible effects listed by their ids, optional (defaults to none)
         "vehs_rainbow"
     }
