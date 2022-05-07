@@ -97,7 +97,7 @@ You can enable a console window for logs by creating a `.enableconsole` file ins
 You can reload all your scripts in-game by simply turning the mod off and on again with the `CTRL + L` shortcut.
 
 ## Available Functions
-Other than functions provided by the `base, math, table, string` and `bit32` lua libraries and the natives provided by `natives_def.lua`, the following functions are available:
+Outside of functions provided by the `base, math, table, string` and `bit32` lua libraries and the natives provided by `natives_def.lua`, the following functions are available:
 
 ```lua
 print(string): Prints a string in the `chaosLog.txt` file
