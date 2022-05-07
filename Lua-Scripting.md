@@ -47,16 +47,16 @@ Your script will need to contain a `ScriptInfo` table to be able to register as 
 
 ```lua
 ScriptInfo = {
-    Name = "Party Time",                 -- The name of your effect to display, required
-    ScriptId = "misc_partytime",         -- An unique id for your effect, required
-    TimedType = "Normal",                -- The timed type of your effect, optional (defaults to none)
-    WeightMultiplier = 5,                -- Weight multiplier of your effect to make it more / less likely to occur randomly, optional (defaults to 5)
-    IsMeta = false,                      -- Whether this effect is a meta effect, optional (defaults to false)
-    ExcludeFromVoting = false,           -- Whether this effect should be excluded from voting (defaults to false)
-    IsUtility = false,                   -- Whether this effect should only be able to be activated through the debug menu (defaults to false)
-    EffectGroup = "_group_weatherchange" -- Effect group to associate this effect with, groups effects together and affects weighting (defaults to none)
-    ShortcutKeycode = 0                  -- Trigger effect if virtual keycode is pressed, see https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes - 0 to disable (defaults to 0)
-    IncompatibleIds = {                  -- A list of incompatible effects listed by their ids, optional (defaults to none)
+    Name = "Party Time",                  -- The name of your effect to display, required
+    ScriptId = "misc_partytime",          -- An unique id for your effect, required
+    TimedType = "Normal",                 -- The timed type of your effect, optional (defaults to none)
+    WeightMultiplier = 5,                 -- Weight multiplier of your effect to make it more / less likely to occur randomly, optional (defaults to 5)
+    IsMeta = false,                       -- Whether this effect is a meta effect, optional (defaults to false)
+    ExcludeFromVoting = false,            -- Whether this effect should be excluded from voting (defaults to false)
+    IsUtility = false,                    -- Whether this effect should only be able to be activated through the debug menu (defaults to false)
+    EffectGroup = "_group_weatherchange", -- Effect group to associate this effect with, groups effects together and affects weighting (defaults to none)
+    ShortcutKeycode = 0,                  -- Trigger effect if virtual keycode is pressed, see https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes - 0 to disable (defaults to 0)
+    IncompatibleIds = {                   -- A list of incompatible effects listed by their ids, optional (defaults to none)
         "vehs_rainbow"
     }
 }
