@@ -138,7 +138,7 @@ You can modify some of the behaviors of the mod using Meta Modifiers.
 ```lua
 function OnStart()
     MetaModifiers.FlipChaosUI(true)
-    MetaModifiers.AdditionalEffectsToDispatch(99999)
+    MetaModifiers.AdditionalEffectsToDispatch(3)
 end
 
 function OnStop()
