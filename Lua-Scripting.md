@@ -110,9 +110,9 @@ GetAllPeds(): Returns all existing peds on the world
 GetAllVehicles(): Returns all existing vehicles on the world
 GetAllProps(): Returns all existing props on the world
 
-CreatePoolPed(pedType, modelHash, x, y, z, heading): Creates a ped and adds it to the mod's pool for automatic cleanup
-CreatePoolVehicle(modelHash, x, y, z, heading): Creates a vehicle and adds it to the mod's pool for automatic cleanup
-CreatePoolProp(modelHash, x, y, z, dynamic): Creates a prop and adds it to the mod's pool for automatic cleanup
+CreatePoolPed(pedType, modelHash, x, y, z, heading): Creates a ped and adds it to the mod`s pool for automatic cleanup
+CreatePoolVehicle(modelHash, x, y, z, heading): Creates a vehicle and adds it to the mod`s pool for automatic cleanup
+CreatePoolProp(modelHash, x, y, z, dynamic): Creates a prop and adds it to the mod`s pool for automatic cleanup
 
 CreateTempVehicle(modelHash, x, y, z, heading): Creates a vehicle with `SET_VEHICLE_AS_NO_LONGER_NEEDED` already applied
 
