@@ -120,8 +120,15 @@ GetAllWeapons(): Returns every existing weapon in the game
 GetAllPedModels(): Returns every existing ped model in the game
 GetAllVehicleModels(): Returns every existing vehicle model in the game
 
-OverrideScreenShader(shaderSource) : Replaces the lens distortion shader with your own pixel shader source, ensure EffectCategory is set to "Shader" as only one shader replacement can run at a time, see https://github.com/gta-chaos-mod/ChaosModV/blob/master/ChaosMod/Effects/db/Misc/MiscShaderTnPanel.cpp for an example pixel shader
-ResetScreenShader() : Reset lens distortion shader back to normal
+OverrideShader(shaderType, shaderSource) : Replaces the lens distortion shader with your own pixel shader source, ensure EffectCategory is set to "Shader" as only one shader replacement can run at a time, see https://github.com/gta-chaos-mod/ChaosModV/blob/master/ChaosMod/Effects/db/Misc/MiscShaderTnPanel.cpp for an example pixel shader
+--[[
+shaderType can be any of the following:
+    EOverrideShaderType.LensDistortion : Overrides screen lens distortion shader
+    EOverrideShaderType.Snow           : Overrides snow shader, requires SetSnowState(true)
+]]--
+ResetShader() : Reset shaders back to normal
+
+SetSnowState(bool) : Whether there should be snow on the ground
 ```
 
 ## Effect Groups
