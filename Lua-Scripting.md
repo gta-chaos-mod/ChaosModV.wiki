@@ -129,6 +129,8 @@ shaderType can be any of the following:
 ResetShader() : Reset shaders back to normal
 
 SetSnowState(bool) : Whether there should be snow on the ground
+
+IsVehicleBraking(vehicle) : Returns whether vehicle is braking
 ```
 
 ## Effect Groups
