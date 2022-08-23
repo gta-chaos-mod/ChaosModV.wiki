@@ -6,4 +6,4 @@
 
 `CTRL + ,`: Open a menu allowing you to activate effects manually (disabled effects don't show up in there, also disabled by default)
 
-`CTRL + SHIFT + K`: Attempt to free game from black screen softlock (available since 1.11.3, enabled by default)
+`CTRL + SHIFT + K`: Attempt to free game from black screen softlock (available since v1.11.3, enabled by default)
