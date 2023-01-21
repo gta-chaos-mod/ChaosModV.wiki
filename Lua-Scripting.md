@@ -63,6 +63,14 @@ ScriptInfo = {
 }
 ```
 
+## Natives
+
+Natives are the game script functions you can call in your script to do certain actions.
+
+There are several databases of all the natives that have been found online, the [FiveM NativeDB](https://docs.fivem.net/natives/) being one of them for instance.
+
+Consult the example above to see how to invoke them.
+
 ## Timed Types
 
 The following timed types exist:
