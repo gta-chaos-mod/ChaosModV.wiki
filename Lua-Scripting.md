@@ -101,7 +101,7 @@ You can reload all your scripts in-game by simply turning the mod off and on aga
 Outside of functions provided by the `base, math, table, string` and `bit32` lua libraries and the natives provided by `natives_def.lua`, the following functions are available:
 
 ```lua
-print(string): Prints a string in the `chaosLog.txt` file
+print(string): Prints a string in the `chaoslog.txt` file
 _invoke(nativeHash, returnType, arguments...): Invokes a native
 WAIT(ms): Pauses the current fiber for `x` milliseconds
 GetTickCount(): Calls the WIN32 `GetTickCount64` function
@@ -131,6 +131,9 @@ ResetShader() : Reset shaders back to normal
 SetSnowState(bool) : Whether there should be snow on the ground
 
 IsVehicleBraking(vehicle) : Returns whether vehicle is braking
+
+EnableScriptThreadBlock() : Blocks all script threads except this one
+DisableScriptThreadBlock() : Disables the above block
 ```
 
 ## Effect Groups
