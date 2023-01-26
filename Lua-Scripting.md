@@ -142,6 +142,11 @@ IsVehicleBraking(vehicle) : Returns whether vehicle is braking
 
 EnableScriptThreadBlock() : Blocks all script threads except this one
 DisableScriptThreadBlock() : Disables the above block
+
+LoadModel(model_hash) : Requests a model to be loaded into memory and blocks until done so
+
+GetChaosModVersion() : Returns the mod version
+GetGameBuild() : Returns the current game build 
 ```
 
 ## Effect Groups
