@@ -12,6 +12,8 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 `.forcenovotingconsole`: Disables the voting proxy console on debug builds
 
+`.enabledebugsocket` (since v1.12): Enables access to the web panel to interact with the mod, accessible through https://gopong.dev/chaospanel/  
+
 ## Deprecated Flags
 
 `.twitchmode`: **NOT REQUIRED ANYMORE SINCE v1.6!** Enable twitch voting & show twitch tab in config utility
