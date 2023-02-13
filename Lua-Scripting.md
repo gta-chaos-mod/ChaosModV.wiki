@@ -6,6 +6,8 @@ Afterwards create a `scripts` folder in the same directory. That's where all the
 
 Now create your own Lua script inside that folder.
 
+Autocomplete if you use VS Code: https://github.com/gta-chaos-mod/ChaosModV/blob/master/scripts/generate_vsc_snippets.py
+
 ## Example
 Here's an example of what a script can look like:
 ```lua
