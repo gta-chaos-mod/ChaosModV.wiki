@@ -120,9 +120,14 @@ GetAllPeds(): Returns all existing peds on the world
 GetAllVehicles(): Returns all existing vehicles on the world
 GetAllProps(): Returns all existing props on the world
 
+LoadModel(model_hash) : Requests a model to be loaded into memory and blocks until done so
+
 CreatePoolPed(pedType, modelHash, x, y, z, heading): Creates a ped and adds it to the mod`s pool for automatic cleanup
 CreatePoolVehicle(modelHash, x, y, z, heading): Creates a vehicle and adds it to the mod`s pool for automatic cleanup
 CreatePoolProp(modelHash, x, y, z, dynamic): Creates a prop and adds it to the mod`s pool for automatic cleanup
+CreateTempVehicleOnPlayerPos(modelHash, heading): Creates a vehicle on the player's coords with SET_VEHICLE_AS_NO_LONGER_NEEDED applied
+SetSurroundingPedsInVehicles(modelHash, distance): Creates a vehicle for each nearby ped and sets them into it, set distance to <= 0 for unlimited distance
+ReplaceVehicle(vehicle, bAddToPool): Replaces the specified vehicle with a random vehicle, if bAddToPool == false make sure to handle despawning yourself
 
 CreateTempVehicle(modelHash, x, y, z, heading): Creates a vehicle with `SET_VEHICLE_AS_NO_LONGER_NEEDED` already applied
 
@@ -145,7 +150,15 @@ IsVehicleBraking(vehicle) : Returns whether vehicle is braking
 EnableScriptThreadBlock() : Blocks all script threads except this one
 DisableScriptThreadBlock() : Disables the above block
 
-LoadModel(model_hash) : Requests a model to be loaded into memory and blocks until done so
+SetAudioPitch(pitch): Overrides pitch of all played game sounds
+ResetAudioPitch(): Resets pitch override
+SetAudioClearness(clearness): Overrides clearness of all played game sounds
+ResetAudioClearness(): Resets clearness override
+
+GetGameplayCamOffsetInWorldCoords(offset) : offset as Vector3
+GetCoordsFromGameplayCam(distance)
+
+IsWeaponShotgun(weaponHash)
 
 GetChaosModVersion() : Returns the mod version
 GetGameBuild() : Returns the current game build 
