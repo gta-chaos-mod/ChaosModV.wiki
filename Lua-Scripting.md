@@ -11,9 +11,9 @@ Autocomplete if you use VS Code: https://github.com/gta-chaos-mod/ChaosModV/blob
 ## Example
 Here's an example of what a script can look like:
 ```lua
-ScriptInfo = {
+EffectInfo = { -- ScriptInfo for mod version < 1.12
     Name = "Party Time",
-    ScriptId = "misc_partytime",
+    EffectId = "misc_partytime", -- ScriptId for mod version < 1.12
     TimedType = "Normal",
     IncompatibleIds = {
         "vehs_rainbow"
