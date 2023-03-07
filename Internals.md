@@ -6,6 +6,7 @@ OnStop is called as soon as the effect is about to be stopped, be it by the time
 OnTick is called once each frame after OnStart has been called and before OnStop gets called.
 
 For non-timed effects the lifecycle looks like this: OnStart -> OnTick -> OnStop
+
 And for timed effects: OnStart -> OnStop
 
 Between each call there is a 1 frame pause. So OnStart gets called, one frame pause, OnTick is then called for the remainder until the effect gets the stop signal and OnStop is called.
