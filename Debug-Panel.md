@@ -8,6 +8,6 @@ By clicking on the `Execute Script` button you can also run your own Lua script 
 
 ![image](https://user-images.githubusercontent.com/4201956/223564508-4b85e48c-be9b-48ea-a5ac-6cd4fe47ac71.png)
 
-It will also give you the script specific logs right next to the edit box.
+It will also display the script specific logs right next to the edit box.
 
 ![image](https://user-images.githubusercontent.com/4201956/223564965-386d4689-58d0-4f13-a392-06ca72d36699.png)
