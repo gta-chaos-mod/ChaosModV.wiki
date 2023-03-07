@@ -48,9 +48,9 @@ end
 Your script will need to contain a `ScriptInfo` table to be able to register as an effect. The table either must or can contain the following:
 
 ```lua
-ScriptInfo = {
+EffectInfo = {                            -- Renamed from ScriptInfo since v1.12
     Name = "Party Time",                  -- The name of your effect to display, required
-    ScriptId = "misc_partytime",          -- An unique id for your effect, required
+    EffectId = "misc_partytime",          -- An unique id for your effect, required (renamed from ScriptId since v1.12)
     TimedType = "Normal",                 -- The timed type of your effect (defaults to none)
     WeightMultiplier = 5,                 -- Weight multiplier of your effect to make it more / less likely to occur randomly (defaults to 5)
     IsMeta = false,                       -- Whether this effect is a meta effect (defaults to false)
