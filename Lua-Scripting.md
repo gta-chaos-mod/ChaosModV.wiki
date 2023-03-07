@@ -160,6 +160,9 @@ GetCoordsFromGameplayCam(distance)
 
 IsWeaponShotgun(weaponHash)
 
+OverrideEffectName(name) : Overrides effect name before OnStart finishes, only available in OnStart
+OverrideEffectNameById(id) : Overrides effect name with name of another effect id before OnStart finishes, only available in OnStart
+
 GetChaosModVersion() : Returns the mod version
 GetGameBuild() : Returns the current game build 
 ```
