@@ -116,6 +116,9 @@ _invoke(nativeHash, returnType, arguments...): Invokes a native
 WAIT(ms): Pauses the current fiber for `x` milliseconds
 GetTickCount(): Calls the WIN32 `GetTickCount64` function
 
+IsKeyPressed(keycode) : Whether a keyboard key is currently pressed, see https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes
+IsKeyJustPressed(keycode) : Whether a keyboard key has only just been pressed
+
 GetAllPeds(): Returns all existing peds on the world
 GetAllVehicles(): Returns all existing vehicles on the world
 GetAllProps(): Returns all existing props on the world
