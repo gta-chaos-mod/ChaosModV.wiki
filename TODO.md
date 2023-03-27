@@ -1,0 +1,28 @@
+* Effect profiling
+
+* Ability to override submission effect attributes using the effect config window
+
+* Optimizing script evaluation by utilizing parallelism
+    * Natives aren't thread-safe so that needs a solution
+    * Perhaps somehow detect if natives are being called during evaluation phase and schedule to main thread
+
+* YouTube viewer voting support
+    * Work already done at https://github.com/Elias-Graf/ChaosModV/tree/feature/youTubeVotingProvider, just needs testing + integration
+
+* Ahead of time pattern scanning
+    * Current lazy approach causes stutter
+    * Evaluate patterns during mod startup for Release builds and keep lazy evaluation for Debug for shorter loading times maybe?
+
+* Tests of some sort
+    * Not sure what and how exactly yet
+
+* Config presets
+    * Export and Import
+    * Workshop support
+    * Merging single attributes to existing config, useful for e.g. effect name translations
+
+* More comments and documentation
+    * Good practices and bad practices for effects
+
+* Subsystems for different RAGE games
+    * Maybe this will live on to support GTA VI as well, who knows
