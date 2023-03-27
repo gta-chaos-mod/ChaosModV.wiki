@@ -22,7 +22,7 @@
     * Merging single attributes to existing config, useful for e.g. effect name translations
 
 * More comments and documentation
-    * Good practices and bad practices for effects
+    * Good and bad practices for effect development 
 
 * Subsystems for different RAGE games
     * Maybe this will live on to support GTA VI as well, who knows
