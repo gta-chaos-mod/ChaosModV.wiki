@@ -9,7 +9,7 @@ For non-timed effects the lifecycle looks like this: OnStart -> OnStop
 
 And for timed effects: OnStart -> OnTick -> OnStop
 
-Between each call there is a 1 frame pause. So OnStart gets called, one frame pause, OnTick is then called for the remainder until the effect gets the stop signal and OnStop is called.
+Each call only occurs once per frame.
 
 WAIT calls will pause an effect for X duration (in milliseconds). WAIT calls will not affect anything other than the effect itself as they run in individual fibers (aka lightweight threads). They are allowed at any stage of the lifecycle, though if the user is either clearing all effects or disabling the mod the following occurs:
 - The time passed to WAIT will be ignored; WAIT calls will behave as if X is always 0
