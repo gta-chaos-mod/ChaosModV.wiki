@@ -2,9 +2,9 @@
 
 * Ability to override submission effect attributes using the effect config window
 
-* Optimizing script evaluation by utilizing parallelism
-    * Natives aren't thread-safe so that needs a solution
-    * Perhaps somehow detect if natives are being called during evaluation phase and schedule to main thread
+* ~~Optimizing script evaluation by utilizing parallelism~~ **DONE**
+    * ~~Natives aren't thread-safe so that needs a solution~~
+    * ~~Perhaps somehow detect if natives are being called during evaluation phase and schedule to main thread~~
 
 * YouTube viewer voting support
     * Work already done at https://github.com/Elias-Graf/ChaosModV/tree/feature/youTubeVotingProvider, just needs testing + integration
