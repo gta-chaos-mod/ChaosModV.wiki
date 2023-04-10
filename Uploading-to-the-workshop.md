@@ -1,4 +1,4 @@
-Starting with mod version v1.12, you are able to download external effect scripts and sounds from the comfort of the config utility and have them immediately loaded in the mod through hot reloading.
+Starting with mod version v2.0, you are able to download external effect scripts and sounds from the comfort of the config utility and have them immediately loaded in the mod through hot reloading.
 
 ![image](https://user-images.githubusercontent.com/4201956/223480904-1de2e475-2a28-4290-a9af-6b4efb4cbb5a.png)
 
