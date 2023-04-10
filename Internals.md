@@ -1,3 +1,5 @@
+Note: this page is written with the latest git master commit in mind
+
 # Effect Lifecycle
 
 Effects have 3 functions which handle logic at different points of the lifecycle: OnStart, OnStop and OnTick.
