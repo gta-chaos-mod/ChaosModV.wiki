@@ -12,9 +12,11 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 `.forcenovotingconsole`: Disables the voting proxy console on debug builds
 
-`.enabledebugsocket` (since v1.12): Enables access to the web panel to interact with the mod, accessible through https://gopong.dev/chaospanel/
+### Since v2.0
 
-`.clearlogfileonreset` (since v1.12): Clears the log file on mod reset, restoring the behavior from the mod versions before v1.11.4
+`.enabledebugsocket`: Enables access to the web panel to interact with the mod, accessible through https://gopong.dev/chaospanel/
+
+`.clearlogfileonreset`: Clears the log file on mod reset, restoring the behavior from the mod versions before v1.11.4
 
 ## Deprecated Flags
 
