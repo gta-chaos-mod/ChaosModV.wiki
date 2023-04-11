@@ -18,7 +18,7 @@ For sounds the following applies:
 
 You can also store .txt files in case you want to provide some additional info for people who browse through your downloaded submission's files.
 
-Once you are done archive the content of your submission work directory as a .zip file - without any kind of password protection of course. If you want to upload sounds make sure the created archive didn't create a root folder where all your files are contained in as that will break them!
+Once you are done archive the content of your submission work directory as an unprotected .zip file. If you want to upload sounds make sure the created archive didn't create a root folder where all your files are contained in as that will break them!
 
 # Uploading
 
