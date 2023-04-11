@@ -22,7 +22,7 @@ Once you are done archive the content of your submission work directory as an un
 
 # Uploading
 
-First off you will need an account. Account creation is currently only possible through an admin but will eventually be opened up. Contact either `pongo1231#6909` on discord or `pongo1999712@gmail.com` with your desired username (and optionally password).
+First off you will need an account. Account creation is currently only possible through an admin but will eventually be opened up. Contact either `pongo1231#6909` on discord or `pongo12310@gmail.com` with your desired username (and optionally password).
 
 Once you have an account visit https://chaos.gopong.dev/workshop/view and log in with your credentials.
 
