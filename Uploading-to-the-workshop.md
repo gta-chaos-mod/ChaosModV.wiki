@@ -16,7 +16,7 @@ For sounds the following applies:
     * global_effectdispatch.mp3 to play a sound on each effect dispatch
     * If you want to use varied sounds you can instead create a folder with the same name (minus the .mp3) and store sound files with random names inside there
 
-You can also store .txt files in case you want to provide some additional info for people who browse through your downloaded submission.
+You can also store .txt files in case you want to provide some additional info for people who browse through your downloaded submission's files.
 
 Once you are done archive the content of your submission work directory as a .zip file - without any kind of password protection of course. If you want to upload sounds make sure the created archive didn't create a root folder where all your files are contained in as that will break them!
 
