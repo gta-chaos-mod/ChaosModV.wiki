@@ -11,9 +11,9 @@ Autocomplete if you use VS Code: https://github.com/gta-chaos-mod/ChaosModV/blob
 ## Example
 Here's an example of what a script can look like:
 ```lua
-EffectInfo = { -- ScriptInfo for mod version < 1.12
+EffectInfo = { -- ScriptInfo for mod version < 2.0
     Name = "Party Time",
-    EffectId = "misc_partytime", -- ScriptId for mod version < 1.12
+    EffectId = "misc_partytime", -- ScriptId for mod version < 2.0
     TimedType = "Normal",
     IncompatibleIds = {
         "vehs_rainbow"
@@ -48,9 +48,9 @@ end
 Your script will need to contain a `ScriptInfo` table to be able to register as an effect. The table either must or can contain the following:
 
 ```lua
-EffectInfo = {                            -- Renamed from ScriptInfo since v1.12
+EffectInfo = {                            -- Renamed from ScriptInfo since v2.0
     Name = "Party Time",                  -- The name of your effect to display, required
-    EffectId = "misc_partytime",          -- An unique id for your effect, required (renamed from ScriptId since v1.12)
+    EffectId = "misc_partytime",          -- An unique id for your effect, required (renamed from ScriptId since v2.0)
     TimedType = "Normal",                 -- The timed type of your effect (defaults to none)
     WeightMultiplier = 5,                 -- Weight multiplier of your effect to make it more / less likely to occur randomly (defaults to 5)
     IsMeta = false,                       -- Whether this effect is a meta effect (defaults to false)
@@ -111,63 +111,119 @@ You can reload all your scripts in-game by simply turning the mod off and on aga
 Outside of functions provided by the `base, math, table, string` and `bit32` lua libraries and the natives provided by `natives_def.lua`, the following functions are available:
 
 ```lua
-print(string): Prints a string in the `chaoslog.txt` file
-_invoke(nativeHash, returnType, arguments...): Invokes a native
-WAIT(ms): Pauses the current fiber for `x` milliseconds
-GetTickCount(): Calls the WIN32 `GetTickCount64` function
+# Prints a string in the `chaoslog.txt` file
+print(string)
 
-IsKeyPressed(keycode) : Whether a keyboard key is currently pressed, see https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes
-IsKeyJustPressed(keycode) : Whether a keyboard key has only just been pressed
+# Invokes a native
+_invoke(nativeHash, returnType, arguments...)
 
-GetAllPeds(): Returns all existing peds on the world
-GetAllVehicles(): Returns all existing vehicles on the world
-GetAllProps(): Returns all existing props on the world
+# Pauses the current fiber for `x` milliseconds
+WAIT(ms)
 
-LoadModel(model_hash) : Requests a model to be loaded into memory and blocks until done so
+# Calls the WIN32 `GetTickCount64` function
+GetTickCount()
 
-CreatePoolPed(pedType, modelHash, x, y, z, heading): Creates a ped and adds it to the mod`s pool for automatic cleanup
-CreatePoolVehicle(modelHash, x, y, z, heading): Creates a vehicle and adds it to the mod`s pool for automatic cleanup
-CreatePoolProp(modelHash, x, y, z, dynamic): Creates a prop and adds it to the mod`s pool for automatic cleanup
-CreateTempVehicleOnPlayerPos(modelHash, heading): Creates a vehicle on the player's coords with SET_VEHICLE_AS_NO_LONGER_NEEDED applied
-SetSurroundingPedsInVehicles(modelHash, distance): Creates a vehicle for each nearby ped and sets them into it, set distance to <= 0 for unlimited distance
-ReplaceVehicle(vehicle, bAddToPool): Replaces the specified vehicle with a random vehicle, if bAddToPool == false make sure to handle despawning yourself
+# Whether a keyboard key is currently pressed, see https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes
+IsKeyPressed(keycode)
 
-CreateTempVehicle(modelHash, x, y, z, heading): Creates a vehicle with `SET_VEHICLE_AS_NO_LONGER_NEEDED` already applied
+# Whether a keyboard key has only just been pressed
+IsKeyJustPressed(keycode)
 
-GetAllWeapons(): Returns every existing weapon in the game
-GetAllPedModels(): Returns every existing ped model in the game
-GetAllVehicleModels(): Returns every existing vehicle model in the game
+# Returns all existing peds on the world
+GetAllPeds()
+# Returns all existing vehicles on the world
+GetAllVehicles()
+# Returns all existing props on the world
+GetAllProps()
 
-OverrideShader(shaderType, shaderSource) : Replaces the lens distortion shader with your own pixel shader source, ensure EffectCategory is set to "Shader" as only one shader replacement can run at a time, see https://github.com/gta-chaos-mod/ChaosModV/blob/master/ChaosMod/Effects/db/Misc/MiscShaderTnPanel.cpp for an example pixel shader
+# Requests a model to be loaded into memory and blocks until done so
+LoadModel(modelHash)
+
+# Creates a ped and adds it to the mod`s pool for automatic cleanup
+CreatePoolPed(pedType, modelHash, x, y, z, heading)
+
+# Creates a vehicle and adds it to the mod`s pool for automatic cleanup
+CreatePoolVehicle(modelHash, x, y, z, heading)
+
+# Creates a prop and adds it to the mod`s pool for automatic cleanup
+CreatePoolProp(modelHash, x, y, z, dynamic)
+
+# Creates a vehicle on the player's coords with SET_VEHICLE_AS_NO_LONGER_NEEDED applied
+CreateTempVehicleOnPlayerPos(modelHash, heading)
+
+# Creates a vehicle for each nearby ped and sets them into it, set distance to <= 0 for unlimited distance
+SetSurroundingPedsInVehicles(modelHash, distance)
+
+# Replaces the specified vehicle with a random vehicle, if bAddToPool == false make sure to handle despawning yourself
+ReplaceVehicle(vehicle, bAddToPool)
+
+# Creates a vehicle with `SET_VEHICLE_AS_NO_LONGER_NEEDED` already applied
+CreateTempVehicle(modelHash, x, y, z, heading)
+
+# Returns every existing weapon in the game
+GetAllWeapons()
+
+# Returns every existing ped model in the game
+GetAllPedModels()
+
+# Returns every existing vehicle model in the game
+GetAllVehicleModels()
+
+# Replaces the lens distortion shader with your own pixel shader source, ensure EffectCategory is set to "Shader" as only one shader replacement can run at a time, see https://github.com/gta-chaos-mod/ChaosModV/blob/master/ChaosMod/Effects/db/Misc/MiscShaderTnPanel.cpp for an example pixel shader
 --[[
 shaderType can be any of the following:
     EOverrideShaderType.LensDistortion : Overrides screen lens distortion shader
     EOverrideShaderType.Snow           : Overrides snow shader, requires SetSnowState(true)
 ]]--
-ResetShader() : Reset shaders back to normal
+OverrideShader(shaderType, shaderSource)
 
-SetSnowState(bool) : Whether there should be snow on the ground
+# Reset shaders back to normal
+ResetShader()
 
-IsVehicleBraking(vehicle) : Returns whether vehicle is braking
+# Whether there should be snow on the ground
+SetSnowState(bool)
 
-EnableScriptThreadBlock() : Blocks all script threads except this one
-DisableScriptThreadBlock() : Disables the above block
+# Returns whether vehicle is braking
+IsVehicleBraking(vehicle)
 
-SetAudioPitch(pitch): Overrides pitch of all played game sounds
-ResetAudioPitch(): Resets pitch override
-SetAudioClearness(clearness): Overrides clearness of all played game sounds
-ResetAudioClearness(): Resets clearness override
+# Since v2.0
 
-GetGameplayCamOffsetInWorldCoords(offset) : offset as Vector3
+# Blocks all script threads except this one
+EnableScriptThreadBlock()
+
+# Disables the above block
+DisableScriptThreadBlock()
+
+# Overrides pitch of all played game sounds
+SetAudioPitch(pitch)
+
+# Resets pitch override
+ResetAudioPitch()
+
+# Overrides clearness of all played game sounds
+SetAudioClearness(clearness)
+
+# Resets clearness override
+ResetAudioClearness()
+
+# Offset as Vector3
+GetGameplayCamOffsetInWorldCoords(offset)
+
 GetCoordsFromGameplayCam(distance)
 
 IsWeaponShotgun(weaponHash)
 
-OverrideEffectName(name) : Overrides effect name before OnStart finishes, only available in OnStart
-OverrideEffectNameById(id) : Overrides effect name with name of another effect id before OnStart finishes, only available in OnStart
+# Overrides effect name before OnStart finishes, only available in OnStart
+OverrideEffectName(name)
 
-GetChaosModVersion() : Returns the mod version
-GetGameBuild() : Returns the current game build 
+# Overrides effect name with name of another effect id before OnStart finishes, only available in OnStart
+OverrideEffectNameById(id)
+
+# Returns the mod version
+GetChaosModVersion()
+
+# Returns the current game build 
+GetGameBuild()
 ```
 
 ## Effect Groups
