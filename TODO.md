@@ -12,6 +12,7 @@
 * Ahead of time pattern scanning
     * Current lazy approach causes stutter
     * Evaluate patterns during mod startup for Release builds and keep lazy evaluation for Debug for shorter loading times maybe?
+    * Or cache offsets (mapped to patterns) and invalidate on different game build
 
 * Tests of some sort
     * Not sure what and how exactly yet
