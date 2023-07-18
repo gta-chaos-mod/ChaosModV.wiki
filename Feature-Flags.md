@@ -18,6 +18,8 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 `.clearlogfileonreset`: Clears the log file on mod reset, restoring the behavior from the mod versions before v1.11.4
 
+`.nodumps`: Do not generate any crash dumps
+
 ## Deprecated Flags
 
 `.twitchmode`: **NOT REQUIRED ANYMORE SINCE v1.6!** Enable twitch voting & show twitch tab in config utility
