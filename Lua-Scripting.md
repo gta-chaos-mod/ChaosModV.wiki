@@ -56,6 +56,7 @@ EffectInfo = {                            -- Renamed from ScriptInfo since v2.0
     IsMeta = false,                       -- Whether this effect is a meta effect (defaults to false)
     ExcludeFromVoting = false,            -- Whether this effect should be excluded from voting (defaults to false)
     IsUtility = false,                    -- Whether this effect should only be able to be activated through the debug menu (defaults to false)
+    HideRealNameOnStart = false,          -- Whether the effect's name should pop up immediately or only after OnStart (replaced with a fake name until then if available, defaults to false)
     EffectCategory = "None"               -- Effect category to put this effect into, only one effect in a category can run at a time (see https://github.com/gta-chaos-mod/ChaosModV/blob/master/ChaosMod/Effects/EEffectCategory.h#L12= for a list, defaults to none)
     EffectGroup = "_group_weatherchange", -- Effect group to associate this effect with, groups effects together and affects weighting (defaults to none)
     ShortcutKeycode = 0,                  -- Trigger effect if virtual keycode is pressed, see https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes - 0 to disable (defaults to 0)
