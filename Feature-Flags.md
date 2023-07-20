@@ -20,6 +20,8 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 `.nodumps`: Do not generate any crash dumps
 
+`.blacklistedcomponents`: Block components specified inside the file from loading, separate multiple entries using a newline. The list of component names can be found here https://github.com/gta-chaos-mod/ChaosModV/blob/master/ChaosMod/Main.cpp#L182
+
 ## Deprecated Flags
 
 `.twitchmode`: **NOT REQUIRED ANYMORE SINCE v1.6!** Enable twitch voting & show twitch tab in config utility
