@@ -225,6 +225,9 @@ GetChaosModVersion()
 
 # Returns the current game build 
 GetGameBuild()
+
+# Adds a custom label for use with natives which require one (e.g. DISPLAY_HELP_TEXT_THIS_FRAME)
+AddCustomLabel(label, text)
 ```
 
 ## Effect Groups
