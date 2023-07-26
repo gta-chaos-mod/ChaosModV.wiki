@@ -35,4 +35,4 @@ Afterwards:
 
 If all is well you should be booted back to `Your Submissions` screen with your newly uploaded submission visible. You can also check the `Workshop` tab of the config utility and click on the Refresh button to verify if your submission is viewable.
 
-You have the option to either download your submission directly from that screen ~~(though it's going to be a zstd compressed version of your uploaded archive which not every archiving program can handle)~~ or to edit your submission. If you wish to edit your submission you only have to modify the fields you want to update and optionally upload a new archive.
+You have the option to either download your submission directly from that screen or to edit your submission. If you wish to edit your submission you only have to modify the fields you want to update and optionally upload a new archive.
