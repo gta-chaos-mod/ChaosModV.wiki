@@ -14,7 +14,7 @@ For sounds the following applies:
 * Otherwise the same ruleset as user sounds applies
     * `effect_id`.mp3 to play a sound when a specific effect gets dispatched (check either the source code or the effect-specific settings inside the config utility to fetch the name)
     * global_effectdispatch.mp3 to play a sound on each effect dispatch
-    * If you want to use varied sounds you can instead create a folder with the same name (minus the .mp3) and store sound files with random names inside there
+    * If you want to use varied sounds you can instead create a folder with the same name (minus the .mp3 extension) and store sound files with any names inside there
 
 You can also store .txt files in case you want to provide some additional info for people who browse through your downloaded submission's files.
 
