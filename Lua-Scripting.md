@@ -228,6 +228,9 @@ GetGameBuild()
 
 # Adds a custom label for use with natives which require one (e.g. DISPLAY_HELP_TEXT_THIS_FRAME)
 AddCustomLabel(label, text)
+
+# Displays a text on screen as help text for at least durationSecs seconds
+DisplayHelpText(text, durationSecs)
 ```
 
 ## Effect Groups
