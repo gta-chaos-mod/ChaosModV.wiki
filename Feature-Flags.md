@@ -20,7 +20,9 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 `.nodumps`: Do not generate any crash dumps
 
-`.blacklistedcomponents`: Block components specified inside the file from loading, separate multiple entries using a newline. The list of component names can be found here https://github.com/gta-chaos-mod/ChaosModV/blob/master/ChaosMod/Main.cpp#L182
+`.blacklistedcomponents`: Block components specified inside the file from running. Use a new line for each entry. The list of component names can be found [here](https://github.com/gta-chaos-mod/ChaosModV/blob/master/ChaosMod/Main.cpp#L182)
+
+`.blacklistedhooks`: Block hooks specified inside the file from running. Use a new line for each entry. The list of hook names can be found inside the source files listed [here](https://github.com/gta-chaos-mod/ChaosModV/tree/master/ChaosMod/Memory/Hooks) in the `RegisterHook` declarations. Changes will only take effect after completely restarting the mod (either through shv hot reloading or a game restart).
 
 ## Deprecated Flags
 
