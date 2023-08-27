@@ -232,6 +232,9 @@ AddCustomLabel(label, text)
 
 # Displays a text on screen as help text for at least durationSecs seconds
 DisplayHelpText(text, durationSecs)
+
+# Teleport player (and vehicle they're in) to position, taking ground height into account
+TeleportPlayer(x, y, z, noOffset)
 ```
 
 ## Effect Groups
