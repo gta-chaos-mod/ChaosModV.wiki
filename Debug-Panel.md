@@ -2,12 +2,12 @@ Make sure to enable the `.enabledebugsocket` [feature flag](https://github.com/g
 
 The debug panel lets you trigger any effect in the mod, similar to the Debug Menu. It also allows you to search for specific ones.
 
-![image](https://user-images.githubusercontent.com/4201956/223564154-6bb6c44a-f4c3-4193-a7e6-ba4e33e05b16.png)
+![image](https://github.com/gta-chaos-mod/ChaosModV/assets/4201956/f3953516-f8d8-44e8-9653-e8c0972dd533)
 
 By clicking on the `Execute Script` button you can also run your own Lua script on the go without a mod reload! You can run any native either directly or by registering an effect as usual (which will be automatically removed as soon as it's stopped).
 
-![image](https://user-images.githubusercontent.com/4201956/223564508-4b85e48c-be9b-48ea-a5ac-6cd4fe47ac71.png)
+![image](https://github.com/gta-chaos-mod/ChaosModV/assets/4201956/73ec8735-b036-4430-b266-8786fe28bb32)
 
 It will also display the script specific logs right next to the edit box.
 
-![image](https://user-images.githubusercontent.com/4201956/223564965-386d4689-58d0-4f13-a392-06ca72d36699.png)
+![image](https://github.com/gta-chaos-mod/ChaosModV/assets/4201956/134ffd82-2c37-49a3-8a18-85654164e801)
