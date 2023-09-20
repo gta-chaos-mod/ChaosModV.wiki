@@ -1,6 +1,6 @@
 Starting with mod version v2.0, you are able to download external effect scripts and sounds directly from the config utility and have them loaded in the mod by simply reloading in-game or through a game restart.
 
-![image](https://github.com/gta-chaos-mod/ChaosModV/assets/4201956/0b86f749-9f5e-4269-baf1-c1e9582c638a)
+![image](https://github.com/gta-chaos-mod/ChaosModV/assets/4201956/f9057bc2-727c-493e-ac5f-3812b3d697a3)
 
 Submissions are merely a collection of one or more scripts and/or sounds.
 
