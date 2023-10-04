@@ -24,6 +24,10 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 `.blacklistedhooks`: Block hooks specified inside the file from running. Use a new line for each entry. The list of hook names can be found inside the source files listed [here](https://github.com/gta-chaos-mod/ChaosModV/tree/master/ChaosMod/Memory/Hooks) in the `RegisterHook` declarations. Changes will only take effect after completely restarting the mod (either through shv hot reloading or a game restart).
 
+### Since v2.1
+
+`.disablebuiltineffects`: Prevents built-in effects from registering, allowing only effects through custom effects. Requires either a game restart or shv mod reload to take effect.
+
 ## Deprecated Flags
 
 `.twitchmode`: **NOT REQUIRED ANYMORE SINCE v1.6!** Enable twitch voting & show twitch tab in config utility
