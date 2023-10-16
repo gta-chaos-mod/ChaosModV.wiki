@@ -26,7 +26,7 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 ### Since v2.1
 
-`.disablebuiltineffects`: Prevents built-in effects from registering, allowing only effects through custom effects. Requires either a game restart or shv mod reload to take effect.
+`.disablebuiltineffects`: Prevents built-in effects from registering, allowing only effects registered through custom scripts. Requires either a game restart or shv mod reload to take effect.
 
 ## Deprecated Flags
 
