@@ -28,6 +28,10 @@ Feature Flags allow you to enable mod features which are either experimental or 
 
 `.disablebuiltineffects`: Prevents built-in effects from registering, allowing only effects registered through custom scripts. Requires either a game restart or shv mod reload to take effect.
 
+### Since v2.2
+
+`.uselegacyeffectsoundmanager`: Use legacy MCI effect sound manager rather than the new 3D one
+
 ## Deprecated Flags
 
 `.twitchmode`: **NOT REQUIRED ANYMORE SINCE v1.6!** Enable twitch voting & show twitch tab in config utility
