@@ -235,6 +235,30 @@ DisplayHelpText(text, durationSecs)
 
 # Teleport player (and vehicle they're in) to position, taking ground height into account
 TeleportPlayer(x, y, z, noOffset)
+
+# Since v2.2
+
+# Returns a value between 0.0 (effect start) and 1.0 (effect end), indicating how close the effect is to completion
+GetEffectCompletionPercentage()
+
+# Make the effect sound follow the player's camera
+# This is the default behaviour
+SetEffectSoundFollowPlayer()
+
+# Make the effect sound follow an entity
+SetEffectSoundFollowEntity(entity)
+
+# Make the effect sound play at the specified coords
+SetEffectSoundAtCoords(coords)
+
+# Loop the effect sound - only works in collaboration with SetEffectSoundFollowEntity!
+# Defaults to false
+# Please make sure the entity is either killed or killable to ensure the sound is not played indefinitely!
+SetEffectSoundLooping(state)
+
+# Whether the effect sound should stop once the entity is killed
+# Defaults to true 
+SetEffectSoundStopOnEntityDeath(state)
 ```
 
 ## Effect Groups
