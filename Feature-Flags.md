@@ -31,6 +31,7 @@ Feature Flags allow you to enable mod features which are either experimental or 
 ### Since v2.2
 
 `.uselegacyeffectsoundmanager`: Use legacy MCI effect sound manager rather than the new 3D one
+`.allowscriptevalnativeinvocations`: Allow calling natives during script evaluation, matching the previous behaviour 
 
 ## Deprecated Flags
 
