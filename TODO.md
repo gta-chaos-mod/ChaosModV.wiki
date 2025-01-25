@@ -5,6 +5,7 @@
 * ~~Optimizing script evaluation by utilizing parallelism~~ **DONE**
     * ~~Natives aren't thread-safe so that needs a solution~~
     * ~~Perhaps somehow detect if natives are being called during evaluation phase and schedule to main thread~~
+    * UPDATE: Scripts now use the same Lua state with different environments, making evaluation of hundreds of scripts near instant whilst also only utilizing a single thread
 
 * YouTube viewer voting support
     * Work already done at https://github.com/Elias-Graf/ChaosModV/tree/feature/youTubeVotingProvider, just needs testing + integration
