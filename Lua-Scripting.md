@@ -311,7 +311,7 @@ GET_VEHICLE_CUSTOM_PRIMARY_COLOUR(vehicle, r, g, b)
 print(r:AsInteger() .. " " .. g:AsInteger() .. " " .. b:AsInteger())
 ```
 
-(You can also use `AsBoolean`, `AsFloat`, `AsString` or `AsVector3` depending on the type of the stored data)
+(You can also use `AsUnsignedInteger`, `AsBoolean`, `AsFloat`, `AsString` or `AsVector3` depending on the type of the stored data)
 
 Sending data to a native:
 
